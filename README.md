@@ -53,6 +53,7 @@ Aplicación nativa para Android diseñada para organizar una o varias despensas 
 • Serialización: Kotlinx Serialization (JSON)
 
 📸 Capturas de Pantalla
+
 <img width="200" height="445" alt="image" src="https://github.com/user-attachments/assets/7c07b2c0-92c3-4826-82e1-8be43cc450fb" />
 <img width="200" height="445" alt="image" src="https://github.com/user-attachments/assets/bd51b47d-0eef-4465-a9b8-5f7d2accf9f5" />
 <img width="200" height="445" alt="image" src="https://github.com/user-attachments/assets/b6c0b542-6f41-442b-abb0-af19ad539884" />
