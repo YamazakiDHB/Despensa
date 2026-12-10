@@ -54,8 +54,8 @@ Aplicación nativa para Android diseñada para organizar una o varias despensas 
 
 📸 Capturas de Pantalla
 
-<img width="200" height="445" alt="image" src="https://github.com/user-attachments/assets/7c07b2c0-92c3-4826-82e1-8be43cc450fb" />
-<img width="200" height="445" alt="image" src="https://github.com/user-attachments/assets/bd51b47d-0eef-4465-a9b8-5f7d2accf9f5" />
+<img width="200" height="445" alt="image" src="https://github.com/user-attachments/assets/76aba04b-7d4d-42af-8d88-0a5c8b393e46" />
+<img width="200" height="445" alt="image" src="https://github.com/user-attachments/assets/bef2b87c-4f62-4a68-b5f0-daddca5b9c8b" />
 <img width="200" height="445" alt="image" src="https://github.com/user-attachments/assets/b6c0b542-6f41-442b-abb0-af19ad539884" />
 <img width="200" height="445" alt="image" src="https://github.com/user-attachments/assets/4009bba6-4364-4449-9193-6b92b91cf0c7" />
 
