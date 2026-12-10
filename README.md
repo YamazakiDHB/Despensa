@@ -1,5 +1,5 @@
 
-🏠 Mi Despensa — Gestor de Inventario y Lista de Compras para Android
+🏠 Despensa — Gestor de Inventario y Lista de Compras para Android
 
 Aplicación nativa para Android diseñada para organizar una o varias despensas (casa, departamento, cabaña, oficina), controlar el stock mediante escaneo de códigos de barras y coordinar compras en familia en tiempo real o 100 % sin conexión.
 
