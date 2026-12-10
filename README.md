@@ -36,7 +36,7 @@ Aplicación nativa para Android diseñada para organizar una o varias despensas 
 
 📲 Instalación (APK)
 
-1. Ve a la sección Releases de este repositorio y descarga el último archivo Despensa v1.x.x.apk.
+1. Ve a la sección Releases de este repositorio y descarga el último archivo Despensa-v1.x.x.apk.
 2. Abre el archivo descargado en tu teléfono Android.
 3. Si es la primera vez que instalas una aplicación fuera de Google Play, concede el permiso "Permitir desde esta fuente" cuando Android lo solicite.
 💡 Actualizar sin perder tus datos: Para instalar una nueva versión en el futuro, simplemente descarga el nuevo .apk e instálalo encima del anterior sin desinstalar la aplicación.
