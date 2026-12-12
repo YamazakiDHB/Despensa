@@ -22,6 +22,10 @@ Despensa es desarrollada de forma independiente. Para consultas o solicitudes so
 
 \- \*\*Publicidad (Google AdMob):\*\* el SDK de Google Mobile Ads puede recopilar y compartir dirección IP (ubicación aproximada), interacciones con la app/anuncios, diagnósticos e identificadores del dispositivo (como el ID de publicidad de Android) para mostrar anuncios, medirlos y prevenir fraude.
 
+\- \*\*Búsqueda por código de barras (opcional):\*\* si escaneas un producto que aún no está en tu catálogo local, la app puede consultar su código en Open Food Facts, Open Beauty Facts, Open Products Facts y UPCitemdb para sugerir nombre, marca, categoría o imagen. Esos servicios reciben los datos técnicos habituales de una petición web (como tu dirección IP). No se envían tus despensas ni fotos privadas.
+
+
+
 
 
 \## 3. Permisos del dispositivo
@@ -34,7 +38,9 @@ Despensa es desarrollada de forma independiente. Para consultas o solicitudes so
 
 \## 4. Cifrado en tránsito
 
-Las comunicaciones con Firebase, Google Drive y AdMob viajan cifradas (HTTPS/TLS).
+Las comunicaciones con Firebase, Google Drive, AdMob y los catálogos de códigos de barras (Open Food Facts, Open Beauty Facts, Open Products Facts y UPCitemdb) viajan cifradas (HTTPS/TLS).
+
+
 
 
 
