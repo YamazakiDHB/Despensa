@@ -16,7 +16,7 @@ Aplicación nativa para Android diseñada para organizar una o varias despensas 
 📷 Escáner de Códigos de Barras con Disparo Manual
 
 • Lectura precisa sin duplicados: Visor en vivo con guía de encuadre y botón de disparo manual para sumar (+1) o restar (-1) unidades sin lecturas accidentales.
-• Autocompletado inteligente por internet: Al escanear un código nuevo, consulta automáticamente bases de datos abiertas y gratuitas (Open Food Facts, Open Beauty Facts y Open Products Facts) para rellenar nombre, marca y categoría (alimentos, higiene personal y limpieza).
+• Autocompletado inteligente por internet: Al escanear un código nuevo, consulta automáticamente nuestro catálogo escogido a mano para rellenar imagen, nombre, marca y categoría (alimentos, higiene personal y limpieza).
 • Historial de precios: Permite guardar el último precio pagado y la tienda donde se compró como referencia para futuras compras.
 
 🛒 Lista de Compras Integrada
