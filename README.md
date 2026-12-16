@@ -9,25 +9,33 @@ Aplicación nativa para Android diseñada para organizar una o varias despensas 
 📦 Gestión Multi-Despensa
 
 • Múltiples ubicaciones: Crea y administra distintas despensas independientes desde un selector rápido.
+
 • Control visual de stock: Cuadrícula personalizable (2 o 3 columnas) con fotos comprimidas automáticamente en formato WebP para ocupar mínimo espacio y cargar al instante.
+
 • Alertas inteligentes: Indicadores visuales fijos para productos Agotados (rojo), Stock bajo (naranjo) y fechas de vencimiento próximas.
+
 • Filtros rápidos: Búsqueda instantánea por nombre/marca/código, filtro de alertas activas y selector desplegable por categoría.
 
 📷 Escáner de Códigos de Barras con Disparo Manual
 
 • Lectura precisa sin duplicados: Visor en vivo con guía de encuadre y botón de disparo manual para sumar (+1) o restar (-1) unidades sin lecturas accidentales.
-• Autocompletado inteligente por internet: Al escanear un código nuevo, consulta automáticamente nuestro catálogo escogido a mano para rellenar imagen, nombre, marca y categoría (alimentos, higiene personal y limpieza).
+
+• Autocompletado inteligente por internet: Al escanear un código nuevo, consulta automáticamente nuestro catálogo curado a mano para rellenar imagen, nombre, marca y categoría (alimentos, higiene personal y limpieza).
+
 • Historial de precios: Permite guardar el último precio pagado y la tienda donde se compró como referencia para futuras compras.
 
 🛒 Lista de Compras Integrada
 
 • Aviso al agotarse o quedar última unidad: Al restar stock y llegar a 1 unidad o 0, sugiere añadir el producto directamente a la Lista de compras indicando a qué despensa corresponde (con opción de automatizarlo en Ajustes).
+
 • Reposición con un toque: Marca los artículos comprados en la tienda y muévelos automáticamente de vuelta al inventario de su despensa.
 
 👨‍👩‍👧‍👦 Sincronización Familiar y Respaldos (Opcional)
 
 • Funciona 100 % Offline por defecto: Todos los datos se almacenan localmente en el teléfono mediante Room (SQLite) sin exigir cuentas ni contraseñas.
+
 • Hogar Compartido en Tiempo Real (QR): Empareja múltiples teléfonos escaneando un Código QR (impulsado por Firebase Cloud Firestore con autenticación anónima) para compartir despensas y listas de compras al instante con tu familia.
+
 • Exportar e Importar JSON: Comparte listas o crea respaldos completos en formato .json para enviarlos por WhatsApp o guardarlos donde quieras.
 
 🎨 Personalización de Apariencia
