@@ -10,7 +10,7 @@ Aplicación nativa para Android diseñada para organizar una o varias despensas 
 
 • Múltiples ubicaciones: Crea y administra distintas despensas independientes desde un selector rápido.
 
-• Control visual de stock: Cuadrícula personalizable (2 o 3 columnas) con fotos comprimidas automáticamente en formato WebP para ocupar mínimo espacio y cargar al instante.
+• Control visual de stock: Cuadrícula personalizable (2 o 3 columnas) o modo lista con fotos comprimidas automáticamente en formato WebP para ocupar mínimo espacio y cargar al instante.
 
 • Alertas inteligentes: Indicadores visuales fijos para productos Agotados (rojo), Stock bajo (naranjo) y fechas de vencimiento próximas.
 
