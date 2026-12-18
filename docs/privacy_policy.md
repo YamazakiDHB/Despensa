@@ -26,6 +26,7 @@ Las comunicaciones con Firebase, Google Drive, AdMob y el catálogo público de 
 ## 5. Conservación y eliminación
 - Puedes borrar datos locales desinstalando la app o limpiando su almacenamiento.
 - Puedes dejar o eliminar un hogar compartido desde Ajustes.
-- Para pedir la eliminación de los datos de un hogar en Firestore, escribe a despensa.support@gmail.com indicando el código del hogar (`FAM-...`) y su contraseña.
+- Para eliminar los datos de un hogar en Firestore puedes hacerlo desde la pestaña "Ajustes" de la aplicación y presionando "Eliminar hogar de la nube" o escribiendo a despensa.support@gmail.com indicando el código del hogar (`FAM-...`) y su contraseña.
+
 
 
