@@ -29,4 +29,3 @@ Las comunicaciones con Firebase, Google Drive, AdMob y el catálogo público de 
 - Para eliminar los datos de un hogar en Firestore puedes hacerlo desde la pestaña "Ajustes" de la aplicación y presionando "Eliminar hogar de la nube" o escribiendo a despensa.support@gmail.com indicando el código del hogar (`FAM-...`) y su contraseña.
 
 
-
