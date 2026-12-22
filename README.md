@@ -2,3 +2,8 @@ Catálogo público curado de productos, verificado e ingresado 1 por 1 pensado p
 
 Cada producto es identificado por su código de barras.
 
+
+
+
+
+Antiguo repositorio de la aplicación Despensa • Lista de compras, migrada a Google Play Store.
