@@ -2,7 +2,7 @@ name: Generar índice de catálogo
 on:
   push:
     paths:
-      - '**/catalog/products/*.json'
+      - 'docs/catalog/products/*.json'
   workflow_dispatch:
 
 permissions:
@@ -13,13 +13,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Construir catalog/index.json
+      - name: Construir docs/catalog/index.json
         run: |
           node -e '
             const fs = require("fs");
             const path = require("path");
-            const dir = fs.existsSync("catalog/products") ? "catalog/products" : "docs/catalog/products";
-            const outDir = path.dirname(dir);
+            const dir = "docs/catalog/products";
             const files = fs.readdirSync(dir).filter(f => f.endsWith(".json"));
             const index = [];
             for (const f of files) {
@@ -39,14 +38,14 @@ jobs:
                 console.log("Saltando archivo inválido:", f);
               }
             }
-            fs.writeFileSync(path.join(outDir, "index.json"), JSON.stringify(index));
+            fs.writeFileSync("docs/catalog/index.json", JSON.stringify(index));
             console.log("Total indexados:", index.length);
           '
       - name: Commit index.json
         run: |
           git config user.name "github-actions"
           git config user.email "actions@github.com"
-          git add "**/catalog/index.json" "catalog/index.json" || true
+          git add docs/catalog/index.json
           git commit -m "Actualizar index.json del catálogo" || exit 0
           git pull --rebase origin main || true
           git push
