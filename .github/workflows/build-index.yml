@@ -2,7 +2,7 @@ name: Generar índice de catálogo
 on:
   push:
     paths:
-      - 'docs/catalog/products/*.json'
+      - '**/catalog/products/*.json'
   workflow_dispatch:
 
 permissions:
@@ -17,23 +17,36 @@ jobs:
         run: |
           node -e '
             const fs = require("fs");
-            const files = fs.readdirSync("catalog/products").filter(f => f.endsWith(".json"));
-            const index = files.map(f => {
-              const p = JSON.parse(fs.readFileSync("catalog/products/" + f, "utf8"));
-              return {
-                b: p.barcode,
-                n: p.name,
-                ...(p.brand ? { m: p.brand } : {}),
-                ...(p.category ? { c: p.category } : {}),
-                ...(p.imageUrl ? { i: 1 } : {})
-              };
-            });
-            fs.writeFileSync("catalog/index.json", JSON.stringify(index));
+            const path = require("path");
+            const dir = fs.existsSync("catalog/products") ? "catalog/products" : "docs/catalog/products";
+            const outDir = path.dirname(dir);
+            const files = fs.readdirSync(dir).filter(f => f.endsWith(".json"));
+            const index = [];
+            for (const f of files) {
+              try {
+                const raw = fs.readFileSync(path.join(dir, f), "utf8").trim();
+                if (!raw) continue;
+                const p = JSON.parse(raw);
+                if (!p.barcode || !p.name) continue;
+                index.push({
+                  b: String(p.barcode),
+                  n: String(p.name),
+                  ...(p.brand ? { m: String(p.brand) } : {}),
+                  ...(p.category ? { c: String(p.category) } : {}),
+                  ...(p.imageUrl ? { i: 1 } : {})
+                });
+              } catch (e) {
+                console.log("Saltando archivo inválido:", f);
+              }
+            }
+            fs.writeFileSync(path.join(outDir, "index.json"), JSON.stringify(index));
+            console.log("Total indexados:", index.length);
           '
       - name: Commit index.json
         run: |
           git config user.name "github-actions"
           git config user.email "actions@github.com"
-          git add catalog/index.json
+          git add "**/catalog/index.json" "catalog/index.json" || true
           git commit -m "Actualizar index.json del catálogo" || exit 0
+          git pull --rebase origin main || true
           git push
