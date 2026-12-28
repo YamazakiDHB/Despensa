@@ -2,7 +2,7 @@ name: Generar índice de catálogo
 on:
   push:
     paths:
-      - 'catalog/products/*.json'
+      - 'docs/catalog/products/*.json'
   workflow_dispatch:
 
 permissions:
